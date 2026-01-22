@@ -5,3 +5,7 @@
 
 PixelCats is the home to find the pixel cat you dreamt of!
 
+
+## Attributions
+
+Slava Auchynnikau - Hero Images

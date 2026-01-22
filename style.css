@@ -6,7 +6,6 @@
  --dark-bg-color: #1F2937;
  --hero-text: #F9FAF8;
  --hero-2nd-text:#E5E7EB;
- --hero-logo: #F9FAF8;
 
  --action-color: #3882F6;
 }
@@ -15,6 +14,40 @@
     padding:0;
     margin:0;
     box-sizing: border-box;
-    font-family: 'Roborto', sans-serif;
+    font-family: 'Roboto', sans-serif;
     background-color: var(--dark-bg-color) ;
+}
+
+nav{
+    background-color: red;
+    color:var(--hero-text);
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1em 0;
+}
+
+ul li{
+    list-style-type: none;
+    padding:5px;
+    margin:5px;
+}
+
+ul li a{
+    color:var(--hero-text);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+nav ul{
+    display:flex;
+    
+}
+
+.margin{
+    margin: 0 100px;
+}
+
+header{
+    margin: 1em 100px 0 100px;
 }
