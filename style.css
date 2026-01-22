@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* https://raw.githubusercontent.com/TheOdinProject/curriculum/02f3babb44a3d30dccdf6ca30283ac64ec02abbd/foundations/html_css/flexbox/project-landing-page/imgs/02.png*/
+
+:root{
+ --dark-bg-color: #1F2937;
+ --hero-text: #F9FAF8;
+ --hero-2nd-text:#E5E7EB;
+ --hero-logo: #F9FAF8;
+
+ --action-color: #3882F6;
+}
+
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Roborto', sans-serif;
+    background-color: var(--dark-bg-color) ;
+}
