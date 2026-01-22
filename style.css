@@ -19,12 +19,16 @@
 }
 
 nav{
-    background-color: red;
     color:var(--hero-text);
     display:flex;
     align-items: center;
     justify-content: space-between;
     padding: 1em 0;
+}
+
+nav h3{
+    font-size:24px;
+    
 }
 
 ul li{
@@ -50,4 +54,41 @@ nav ul{
 
 header{
     margin: 1em 100px 0 100px;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1{
+    color: var(--hero-text);
+    font-size:48px;
+    font-weight:900;
+}
+
+.hero p{
+    color:var(--hero-2nd-text);
+    font-size:18px;
+}
+
+.hero h1,
+.hero p{
+    margin-bottom:10px;
+}
+
+button{
+    background-color: var(--action-color);
+    color: var(--hero-text);
+    padding:5px 30px;
+    border: none;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.65);
+    border-radius: 5px;
+}   
+
+header .hero,
+header img{
+    flex-grow: 1;
+}
+
+header img{
+    flex-grow:1;
+    height: 300px;
 }
